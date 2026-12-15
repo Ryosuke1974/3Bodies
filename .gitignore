@@ -1,0 +1,10 @@
+.DS_Store
+*.mp4
+*.app/
+build_app/venv_*/
+build_app/dist*/
+build_app/work*/
+build_app/ffmpeg*
+build_app/build.log
+build_app/*.spec
+__pycache__/
